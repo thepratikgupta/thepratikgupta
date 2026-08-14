@@ -33,7 +33,7 @@
 
 | Layer | Technologies & Tools |
 | :--- | :--- |
-| **Backend & Core** | ![Java](https://img.shields.io/badge/Java_17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
+| **Backend & Core** | ![Java](https://img.shields.io/badge/Java_17+-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) |
 | **AI & Search Engines** | ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white) ![RAG Systems](https://img.shields.io/badge/RAG_Pipelines-009688?style=flat-square) ![Apache Lucene](https://img.shields.io/badge/Apache_Lucene-E45325?style=flat-square&logo=apache&logoColor=white) ![AST Parsers](https://img.shields.io/badge/AST_Code_Intelligence-3178C6?style=flat-square) |
 | **Databases & Caching** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) |
 | **Frontend & Languages** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React_18-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
@@ -132,12 +132,12 @@
 ### 📊 Telemetry & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=thepratikgupta&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" height="155" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thepratikgupta&layout=compact&theme=tokyonight&hide_border=true" height="155" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=thepratikgupta&theme=tokyonight&hide_border=true" height="150" alt="GitHub Streak" />
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=thepratikgupta&theme=tokyo-night&hide_border=true&area=true)](https://github.com/thepratikgupta)
+
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=thepratikgupta&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/thepratikgupta)
+[![GitHub Streak](https://streak-stats.demolab.com?user=thepratikgupta&theme=tokyonight&hide_border=true)](https://github.com/thepratikgupta)
+
 </div>
 
 ---
@@ -154,5 +154,3 @@
 <sub>Engineered by **[Prateek Gupta](https://github.com/thepratikgupta)** • Connect on **[LinkedIn](https://www.linkedin.com/in/prateek-gupta-677a0a21a)**</sub>
 
 </div>
-
-```
