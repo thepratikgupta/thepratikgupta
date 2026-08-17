@@ -108,6 +108,7 @@ Primary Stack: Java 21, Spring Boot 3, Redis, MongoDB, PostgreSQL, Apache Lucene
       </ul>
       <p align="center">
         <a href="https://github.com/thepratikgupta/JurisAI"><b>Source Code →</b></a>
+        <a href="https://your-ai-counsel.vercel.app/"><b>Live Deployment →</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -126,7 +127,7 @@ Primary Stack: Java 21, Spring Boot 3, Redis, MongoDB, PostgreSQL, Apache Lucene
       </ul>
       <p align="center">
         <a href="https://github.com/thepratikgupta/VanillaIDE"><b>Source Code →</b></a> • 
-        <a href="https://code-editor-web-app.vercel.app/"><b>Live Demo →</b></a>
+        <a href="https://code-editor-web-app.vercel.app/"><b>Live Deployment →</b></a>
       </p>
     </td>
   </tr>
